@@ -28,7 +28,7 @@ My core project, dotNetify, will always be free and open source. It's been fun a
 
 Many people has found dotNetify to be a great tool for their business, and if you're one of them, I want to give you confidence that it's going to be around and maintained for a long time by making my work on this project sustainable through monetization of non-core features. 
 
-## How to Buy
+## How to Get it
 
 I'm not ready yet to open up the shop.  But I will be, soon.  Meanwhile, you can register to be notified when I'm ready by emailing me at: admin@dotnetify.net.  You can drop me a note if you want, ask me questions or give me feedback.  I'd love to hear from you!
 
