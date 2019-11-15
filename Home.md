@@ -1,3 +1,5 @@
-# &nbsp;![alt tag](http://dotnetify.net/content/images/greendot.png) dotNetify 
+# <img width="300px" src="http://dotnetify.net/content/images/dotnetify-logo.png">
 
-Documentation and live examples can be found at [http://dotnetify.net](http://dotnetify.net).
+Simple, lightweight, yet powerful way to build real-time HTML + C# .NET web apps.
+* [Documentation + Live Examples Website](http://dotnetify.net)
+* DotNetify-Testing: unit testing framework for dotNetify Applications (Premium)
