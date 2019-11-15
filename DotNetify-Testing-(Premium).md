@@ -24,7 +24,7 @@ There are many more APIs that are designed to make it so easy to test real-time 
 
 ## Why is this not FOSS?
 
-My core project, dotNetify, will always be free and open source. It's been fun and gratifying for me to maintain this project, but it is a lot of work.  I've been doing this for a few years now, and it's costing me much personally.  
+My core project, dotNetify, will always be free and open source. It's been fun and gratifying for me to maintain this project, but it is a lot of work.  I've been doing this for a few years now, and it's personally costing me much.  
 
 Many people has found dotNetify to be a great tool for their business, and if you're one of them, I want to give you confidence that it's going to be around and maintained for a long time by making my work on this project sustainable through monetization of non-core features. 
 
