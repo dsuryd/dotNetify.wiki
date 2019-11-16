@@ -14,13 +14,16 @@ public void HelloWorld_Connect_ReturnsInitialState()
 
    var response = client.Connect(nameof(HelloWorldVM)).As<dynamic>();
 
-   Assert.AreEqual("Hello", response.FirstName);
-   Assert.AreEqual("World", response.LastName);
-   Assert.AreEqual("Hello World", response.FullName);
+   Assert.AreEqual("Hello", (string) response.FirstName);
+   Assert.AreEqual("World", (string) response.LastName);
+   Assert.AreEqual("Hello World", (string) response.FullName);
+
+   response = client.Dispatch(new { FirstName = "Hi" }).As<dynamic>();
+   Assert.Equal("Hi World", (string) response.FullName);
 }
 ```
 
-There are more APIs that are designed to make it so easy to test asynchronous, real-time data flow between the client and the view model. 
+The APIs are designed to make it so easy to test asynchronous, real-time data flow between the client and the view model. 
 
 ## Why is this not FOSS?
 
@@ -28,7 +31,7 @@ My core project, dotNetify, will always be free and open source. It's been fun a
 
 ## How do I get this?
 
-I'm not ready yet to open up shop.  But I will be, soon.  Meanwhile, you can register to be notified when I'm ready by emailing me at: admin@dotnetify.net.  You can drop me a note if you want, ask me questions or give me feedback.  I'd love to hear from you!
+I'm not yet ready to make this available, but it will be soon.  Meanwhile, you can register to be notified when I'm ready by emailing me at: admin@dotnetify.net.  You can drop me a note if you want, ask me questions or give me feedback.  I'd love to hear from you!
 
 
 
