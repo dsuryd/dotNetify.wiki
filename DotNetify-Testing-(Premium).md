@@ -20,7 +20,7 @@ public void HelloWorld_Connect_ReturnsInitialState()
 }
 ```
 
-There are many more APIs that are designed to make it so easy to test real-time data flow between the client and the view model.  It even comes with a utility function to stub any interface you inject to the view model.
+There are more APIs that are designed to make it so easy to test asynchronous, real-time data flow between the client and the view model. 
 
 ## Why is this not FOSS?
 
