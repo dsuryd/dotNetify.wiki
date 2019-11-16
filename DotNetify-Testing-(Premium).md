@@ -1,4 +1,4 @@
-DotNetify-Testing is a unit testing framework for dotNetify applications.  
+__DotNetify-Testing is a unit testing framework for dotNetify applications.__
 
 Use it to thoroughly write unit test for your view models. Its main feature is a HubEmulator object that emulates dotNetify's real-time connection.  Take a look at this basic example:
 
