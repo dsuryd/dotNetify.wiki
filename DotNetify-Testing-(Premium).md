@@ -31,7 +31,14 @@ My core project, dotNetify, will always be free and open source. It's been fun a
 
 ## How do I get this?
 
-I'm not yet ready to make this available, but it will be soon.  Meanwhile, you can register to be notified when I'm ready by emailing me at: admin@dotnetify.net.  You can drop me a note if you want, ask me questions or give me feedback.  I'd love to hear from you!
+The library can be installed from NuGet, but you only permission to use it only if you are a Pro or Team sponsor. 
+
+Pro license limits to 50 client emulation per test project.
+Team license offers unlimited client emulation and private email support.
+
+If you are a sponsor, send me an email at admin@dotnetify.net with your username and I will send you your license.
+
+
 
 
 
