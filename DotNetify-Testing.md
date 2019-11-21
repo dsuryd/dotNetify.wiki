@@ -1,4 +1,4 @@
-__DotNetify-Testing is a unit testing framework for dotNetify applications.__
+DotNetify-Testing is a unit testing framework for dotNetify applications.  __This is a closed source, premium feature.__
 
 Use it to thoroughly write unit test for your view models. Its main feature is a HubEmulator object that emulates dotNetify's real-time connection.  Take a look at this basic example:
 
@@ -32,11 +32,15 @@ My core project, dotNetify, will always be free and open source. It's been fun a
 ## How do I get this?
 
 The library can be installed from NuGet, but you only permission to use it only if you are a Pro or Team sponsor. 
-
-Pro license limits to 50 client emulation per test project.
-Team license offers unlimited client emulation and private email support.
-
 If you are a sponsor, send me an email at admin@dotnetify.net with your username and I will send you your license.
+
+### Pro License
+Usage is limited to 1 developer, 50 client emulation per test project.
+
+### Team License
+Usage is unlimited, and comes with private email support.
+
+
 
 
 
