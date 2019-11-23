@@ -23,7 +23,7 @@ public void HelloWorld_Connect_ReturnsInitialState()
 }
 ```
 
-The APIs are designed to make it so easy to test asynchronous, real-time data flow between the client and the view model. 
+The APIs are designed to make it so easy to test asynchronous, real-time data flow between the client and the view model. For more reference implementations, see dotNetify unit test classes (e.g. [ChatRoomTest](https://github.com/dsuryd/dotNetify/blob/master/UnitTests/ExampleChatRoomTest.cs)).
 
 ## Why is this not FOSS?
 
