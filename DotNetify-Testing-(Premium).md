@@ -31,7 +31,7 @@ My core project, dotNetify, will always be free and open source. It's been fun a
 
 ## How do I get this?
 
-The library can be installed from NuGet, but you only permission to use it only if you are a Pro or Team sponsor. 
+The library can be installed from NuGet, but you have permission to use it only if you are a Pro or Team sponsor. 
 If you are a sponsor, send me an email at admin@dotnetify.net with your username and I will send you your license.
 
 ### Pro License
