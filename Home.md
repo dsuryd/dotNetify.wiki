@@ -5,4 +5,4 @@ Simple, lightweight, yet powerful way to build real-time HTML + C# .NET web apps
 [Documentation + Live Examples Website](http://dotnetify.net)
 
 ## Premium Feature
-* [DotNetify-Testing](https://github.com/dsuryd/dotNetify/wiki/DotNetify-Testing-(Premium))
+* [DotNetify-Testing](https://www.dotnetify.net/core/dotnetify-testing)
